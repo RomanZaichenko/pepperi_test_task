@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Name/Value Pair Manager</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Name/Value Pair Manager</h1>
+
+    <div class="input-section">
+      <input type="text" id="pairInput" placeholder="Enter pair like: name = value" />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <div class="buttons">
+      <button id="sortName">Sort by Name</button>
+      <button id="sortValue">Sort by Value</button>
+      <button id="deleteBtn">Delete Selected</button>
+      <button id="showXml">Show as XML</button>
+    </div>
+
+    <select id="pairList" multiple></select>
+
+    <div id="xmlOutput" class="hidden">
+      <h3>XML Output:</h3>
+      <pre id="xmlContent"></pre>
+    </div>
+  </div>
+</body>
+</html>
